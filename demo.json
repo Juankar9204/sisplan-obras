@@ -1,0 +1,1333 @@
+{
+ "formato": 1,
+ "generado": "2026-12-09T15:09:12",
+ "corte": "2026-11-30",
+ "obra": {
+  "id": "DEMO",
+  "nombre": "OBRA DE DEMOSTRACIÓN",
+  "codigo": "DEMO-2025-001",
+  "entidad": "GAD de ejemplo",
+  "contratista": "Constructora de ejemplo",
+  "fiscalizador": "Fiscalización de ejemplo",
+  "administrador": "",
+  "monto": 2754373.04,
+  "anticipo": 826311.91,
+  "anticipo_pct": 30.0,
+  "amortizacion_pct": 30.0
+ },
+ "cabecera": {
+  "ejecutado": 2510017.26,
+  "avance": 0.911284,
+  "saldo": 244355.78,
+  "aprobadas": 16,
+  "proxima": 17
+ },
+ "plazo": {
+  "inicio": "",
+  "dias": 0,
+  "prorroga": 0,
+  "fin": "",
+  "transcurridos": null,
+  "restantes": null
+ },
+ "matriz": {
+  "tramos": 2726,
+  "desde": "2025-01-05",
+  "hasta": "2026-12-02"
+ },
+ "planillas": [
+  {
+   "numero": 1,
+   "desde": "2025-08-01",
+   "hasta": "2025-08-31",
+   "estado": "APROBADA",
+   "total": 183169.11
+  },
+  {
+   "numero": 2,
+   "desde": "2025-09-01",
+   "hasta": "2025-09-30",
+   "estado": "APROBADA",
+   "total": 311247.94
+  },
+  {
+   "numero": 3,
+   "desde": "2025-10-01",
+   "hasta": "2025-10-31",
+   "estado": "APROBADA",
+   "total": 241222.55
+  },
+  {
+   "numero": 4,
+   "desde": "2025-11-01",
+   "hasta": "2025-11-30",
+   "estado": "APROBADA",
+   "total": 338692.95
+  },
+  {
+   "numero": 5,
+   "desde": "2025-12-01",
+   "hasta": "2025-12-31",
+   "estado": "APROBADA",
+   "total": 283204.77
+  },
+  {
+   "numero": 6,
+   "desde": "2026-01-01",
+   "hasta": "2026-01-31",
+   "estado": "APROBADA",
+   "total": 114016.01
+  },
+  {
+   "numero": 7,
+   "desde": "2026-02-01",
+   "hasta": "2026-02-28",
+   "estado": "APROBADA",
+   "total": 50558.96
+  },
+  {
+   "numero": 8,
+   "desde": "2026-03-01",
+   "hasta": "2026-03-31",
+   "estado": "APROBADA",
+   "total": 39998.35
+  },
+  {
+   "numero": 9,
+   "desde": "2026-04-01",
+   "hasta": "2026-04-30",
+   "estado": "APROBADA",
+   "total": 52175.56
+  },
+  {
+   "numero": 10,
+   "desde": "2026-05-01",
+   "hasta": "2026-05-31",
+   "estado": "APROBADA",
+   "total": 55691.55
+  },
+  {
+   "numero": 11,
+   "desde": "2026-06-01",
+   "hasta": "2026-06-30",
+   "estado": "APROBADA",
+   "total": 259772.47
+  },
+  {
+   "numero": 12,
+   "desde": "2026-07-01",
+   "hasta": "2026-07-31",
+   "estado": "APROBADA",
+   "total": 140342.14
+  },
+  {
+   "numero": 13,
+   "desde": "2026-08-01",
+   "hasta": "2026-08-31",
+   "estado": "APROBADA",
+   "total": 61447.15
+  },
+  {
+   "numero": 14,
+   "desde": "2026-09-01",
+   "hasta": "2026-09-30",
+   "estado": "APROBADA",
+   "total": 34714.48
+  },
+  {
+   "numero": 15,
+   "desde": "2026-10-01",
+   "hasta": "2026-10-31",
+   "estado": "APROBADA",
+   "total": 308044.88
+  },
+  {
+   "numero": 16,
+   "desde": "2026-11-01",
+   "hasta": "2026-11-30",
+   "estado": "APROBADA",
+   "total": 35718.39
+  }
+ ],
+ "expediente": {
+  "clases": [
+   {
+    "clase": "PRINCIPAL",
+    "nombre": "Contrato principal",
+    "contrato": 2754373.04,
+    "ejecutado": 2510017.26,
+    "avance": 0.911284,
+    "saldo": 244355.78,
+    "planillas": 16,
+    "pendientes": 0
+   },
+   {
+    "clase": "COMPLEMENTARIO",
+    "nombre": "Contrato complementario",
+    "contrato": 220349.78,
+    "ejecutado": 223921.12,
+    "avance": 1.016208,
+    "saldo": -3571.34,
+    "planillas": 6,
+    "pendientes": 1
+   },
+   {
+    "clase": "INCREMENTO",
+    "nombre": "Incremento de cantidades",
+    "contrato": 137710.08,
+    "ejecutado": 112998.26,
+    "avance": 0.820552,
+    "saldo": 24711.82,
+    "planillas": 6,
+    "pendientes": 1
+   },
+   {
+    "clase": "COSTO_MAS_PCT",
+    "nombre": "Costo más porcentaje",
+    "contrato": 55087.44,
+    "ejecutado": 32083.23,
+    "avance": 0.582406,
+    "saldo": 23004.21,
+    "planillas": 6,
+    "pendientes": 1
+   }
+  ],
+  "entregas": [
+   {
+    "nombre": "Planilla 1",
+    "clase": "PRINCIPAL",
+    "numero": 1,
+    "estado": "APROBADA",
+    "desde": "2025-08-01",
+    "hasta": "2025-08-31",
+    "periodo": 183169.11,
+    "acumulado": 183169.11,
+    "anterior": 0.0,
+    "descuadre": 0.0
+   },
+   {
+    "nombre": "Planilla 2",
+    "clase": "PRINCIPAL",
+    "numero": 2,
+    "estado": "APROBADA",
+    "desde": "2025-09-01",
+    "hasta": "2025-09-30",
+    "periodo": 311247.94,
+    "acumulado": 494417.06,
+    "anterior": 183169.11,
+    "descuadre": 0.0
+   },
+   {
+    "nombre": "Planilla 3",
+    "clase": "PRINCIPAL",
+    "numero": 3,
+    "estado": "APROBADA",
+    "desde": "2025-10-01",
+    "hasta": "2025-10-31",
+    "periodo": 241222.55,
+    "acumulado": 735639.61,
+    "anterior": 494417.06,
+    "descuadre": 0.0
+   },
+   {
+    "nombre": "Planilla 4",
+    "clase": "PRINCIPAL",
+    "numero": 4,
+    "estado": "APROBADA",
+    "desde": "2025-11-01",
+    "hasta": "2025-11-30",
+    "periodo": 338692.95,
+    "acumulado": 1074332.54,
+    "anterior": 735639.61,
+    "descuadre": 0.0
+   },
+   {
+    "nombre": "Planilla 5",
+    "clase": "PRINCIPAL",
+    "numero": 5,
+    "estado": "APROBADA",
+    "desde": "2025-12-01",
+    "hasta": "2025-12-31",
+    "periodo": 283204.77,
+    "acumulado": 1357537.27,
+    "anterior": 1074332.54,
+    "descuadre": 0.0
+   },
+   {
+    "nombre": "Planilla 6",
+    "clase": "PRINCIPAL",
+    "numero": 6,
+    "estado": "APROBADA",
+    "desde": "2026-01-01",
+    "hasta": "2026-01-31",
+    "periodo": 114016.01,
+    "acumulado": 1471551.98,
+    "anterior": 1357537.32,
+    "descuadre": 0.0
+   },
+   {
+    "nombre": "Planilla 7",
+    "clase": "PRINCIPAL",
+    "numero": 7,
+    "estado": "APROBADA",
+    "desde": "2026-02-01",
+    "hasta": "2026-02-28",
+    "periodo": 50558.96,
+    "acumulado": 1522112.58,
+    "anterior": 1471552.24,
+    "descuadre": 0.0
+   },
+   {
+    "nombre": "Planilla 8",
+    "clase": "PRINCIPAL",
+    "numero": 8,
+    "estado": "APROBADA",
+    "desde": "2026-03-01",
+    "hasta": "2026-03-31",
+    "periodo": 39998.35,
+    "acumulado": 1562110.94,
+    "anterior": 1522112.23,
+    "descuadre": 0.0
+   },
+   {
+    "nombre": "Planilla 9",
+    "clase": "PRINCIPAL",
+    "numero": 9,
+    "estado": "APROBADA",
+    "desde": "2026-04-01",
+    "hasta": "2026-04-30",
+    "periodo": 52175.56,
+    "acumulado": 1614286.51,
+    "anterior": 1562111.5,
+    "descuadre": 0.56
+   },
+   {
+    "nombre": "Planilla 10",
+    "clase": "PRINCIPAL",
+    "numero": 10,
+    "estado": "APROBADA",
+    "desde": "2026-05-01",
+    "hasta": "2026-05-31",
+    "periodo": 55691.55,
+    "acumulado": 1669978.04,
+    "anterior": 1614286.51,
+    "descuadre": 0.0
+   },
+   {
+    "nombre": "Planilla 11",
+    "clase": "PRINCIPAL",
+    "numero": 11,
+    "estado": "APROBADA",
+    "desde": "2026-06-01",
+    "hasta": "2026-06-30",
+    "periodo": 259772.47,
+    "acumulado": 1929750.48,
+    "anterior": 1669977.68,
+    "descuadre": 0.0
+   },
+   {
+    "nombre": "Planilla 12",
+    "clase": "PRINCIPAL",
+    "numero": 12,
+    "estado": "APROBADA",
+    "desde": "2026-07-01",
+    "hasta": "2026-07-31",
+    "periodo": 140342.14,
+    "acumulado": 2070092.27,
+    "anterior": 1929750.13,
+    "descuadre": 0.0
+   },
+   {
+    "nombre": "Planilla 13",
+    "clase": "PRINCIPAL",
+    "numero": 13,
+    "estado": "APROBADA",
+    "desde": "2026-08-01",
+    "hasta": "2026-08-31",
+    "periodo": 61447.15,
+    "acumulado": 2131539.51,
+    "anterior": 2070092.36,
+    "descuadre": 0.0
+   },
+   {
+    "nombre": "Planilla 14",
+    "clase": "PRINCIPAL",
+    "numero": 14,
+    "estado": "APROBADA",
+    "desde": "2026-09-01",
+    "hasta": "2026-09-30",
+    "periodo": 34714.48,
+    "acumulado": 2166253.99,
+    "anterior": 2131539.51,
+    "descuadre": 0.0
+   },
+   {
+    "nombre": "Planilla 15",
+    "clase": "PRINCIPAL",
+    "numero": 15,
+    "estado": "APROBADA",
+    "desde": "2026-10-01",
+    "hasta": "2026-10-31",
+    "periodo": 308044.88,
+    "acumulado": 2474298.87,
+    "anterior": 2166253.99,
+    "descuadre": 0.0
+   },
+   {
+    "nombre": "Planilla 16",
+    "clase": "PRINCIPAL",
+    "numero": 16,
+    "estado": "APROBADA",
+    "desde": "2026-11-01",
+    "hasta": "2026-11-30",
+    "periodo": 35718.39,
+    "acumulado": 2510017.26,
+    "anterior": 2474298.87,
+    "descuadre": 0.0
+   },
+   {
+    "nombre": "Complementario 1",
+    "clase": "COMPLEMENTARIO",
+    "numero": 1,
+    "estado": "APROBADA",
+    "desde": "2026-06-19",
+    "hasta": "2026-06-30",
+    "periodo": 19327.01,
+    "acumulado": 19327.01,
+    "anterior": 0.0,
+    "descuadre": 0.0
+   },
+   {
+    "nombre": "Complementario 2",
+    "clase": "COMPLEMENTARIO",
+    "numero": 2,
+    "estado": "APROBADA",
+    "desde": "2026-07-01",
+    "hasta": "2026-07-31",
+    "periodo": 34865.19,
+    "acumulado": 54192.2,
+    "anterior": 19327.01,
+    "descuadre": 0.0
+   },
+   {
+    "nombre": "Complementario 3",
+    "clase": "COMPLEMENTARIO",
+    "numero": 3,
+    "estado": "APROBADA",
+    "desde": "2026-08-01",
+    "hasta": "2026-08-31",
+    "periodo": 46473.0,
+    "acumulado": 100665.2,
+    "anterior": 54192.2,
+    "descuadre": 0.0
+   },
+   {
+    "nombre": "Complementario 4",
+    "clase": "COMPLEMENTARIO",
+    "numero": 4,
+    "estado": "APROBADA",
+    "desde": "2026-09-01",
+    "hasta": "2026-09-30",
+    "periodo": 52144.6,
+    "acumulado": 152809.8,
+    "anterior": 100665.2,
+    "descuadre": 0.0
+   },
+   {
+    "nombre": "Complementario 5",
+    "clase": "COMPLEMENTARIO",
+    "numero": 5,
+    "estado": "APROBADA",
+    "desde": "2026-10-01",
+    "hasta": "2026-10-31",
+    "periodo": 45999.73,
+    "acumulado": 198809.53,
+    "anterior": 152809.8,
+    "descuadre": 0.0
+   },
+   {
+    "nombre": "Complementario 6",
+    "clase": "COMPLEMENTARIO",
+    "numero": 6,
+    "estado": "PENDIENTE",
+    "desde": "2026-10-01",
+    "hasta": "2026-10-31",
+    "periodo": 25111.58,
+    "acumulado": 223921.12,
+    "anterior": 198809.53,
+    "descuadre": 0.0
+   },
+   {
+    "nombre": "Incremento 1",
+    "clase": "INCREMENTO",
+    "numero": 1,
+    "estado": "APROBADA",
+    "desde": "2026-06-19",
+    "hasta": "2026-06-30",
+    "periodo": 9415.7,
+    "acumulado": 9415.7,
+    "anterior": 0.0,
+    "descuadre": 0.0
+   },
+   {
+    "nombre": "Incremento 2",
+    "clase": "INCREMENTO",
+    "numero": 2,
+    "estado": "APROBADA",
+    "desde": "2026-07-01",
+    "hasta": "2026-07-31",
+    "periodo": 23777.33,
+    "acumulado": 33193.03,
+    "anterior": 9431.2,
+    "descuadre": 15.49
+   },
+   {
+    "nombre": "Incremento 3",
+    "clase": "INCREMENTO",
+    "numero": 3,
+    "estado": "APROBADA",
+    "desde": "2026-08-01",
+    "hasta": "2026-08-31",
+    "periodo": 21862.96,
+    "acumulado": 55055.99,
+    "anterior": 33193.03,
+    "descuadre": 0.0
+   },
+   {
+    "nombre": "Incremento 4",
+    "clase": "INCREMENTO",
+    "numero": 4,
+    "estado": "APROBADA",
+    "desde": "2026-09-01",
+    "hasta": "2026-09-30",
+    "periodo": 26351.94,
+    "acumulado": 81407.93,
+    "anterior": 55055.99,
+    "descuadre": 0.0
+   },
+   {
+    "nombre": "Incremento 5",
+    "clase": "INCREMENTO",
+    "numero": 5,
+    "estado": "APROBADA",
+    "desde": "2026-10-01",
+    "hasta": "2026-10-31",
+    "periodo": 31590.32,
+    "acumulado": 112998.26,
+    "anterior": 81407.93,
+    "descuadre": 0.0
+   },
+   {
+    "nombre": "Incremento 6",
+    "clase": "INCREMENTO",
+    "numero": 6,
+    "estado": "PENDIENTE",
+    "desde": "2026-10-01",
+    "hasta": "2026-10-31",
+    "periodo": 31590.32,
+    "acumulado": 112998.26,
+    "anterior": 81407.93,
+    "descuadre": -31590.33
+   },
+   {
+    "nombre": "Costo + % 1",
+    "clase": "COSTO_MAS_PCT",
+    "numero": 1,
+    "estado": "APROBADA",
+    "desde": "2026-06-19",
+    "hasta": "2026-06-30",
+    "periodo": 8077.29,
+    "acumulado": 8077.29,
+    "anterior": 0.0,
+    "descuadre": 0.0
+   },
+   {
+    "nombre": "Costo + % 2",
+    "clase": "COSTO_MAS_PCT",
+    "numero": 2,
+    "estado": "APROBADA",
+    "desde": "2026-07-01",
+    "hasta": "2026-07-31",
+    "periodo": 2305.66,
+    "acumulado": 10382.95,
+    "anterior": 8077.29,
+    "descuadre": 0.0
+   },
+   {
+    "nombre": "Costo + % 3",
+    "clase": "COSTO_MAS_PCT",
+    "numero": 3,
+    "estado": "APROBADA",
+    "desde": "2026-08-01",
+    "hasta": "2026-08-31",
+    "periodo": 1008.68,
+    "acumulado": 11391.63,
+    "anterior": 10382.95,
+    "descuadre": 0.0
+   },
+   {
+    "nombre": "Costo + % 4",
+    "clase": "COSTO_MAS_PCT",
+    "numero": 4,
+    "estado": "APROBADA",
+    "desde": "2026-09-01",
+    "hasta": "2026-09-30",
+    "periodo": 5784.09,
+    "acumulado": 17175.72,
+    "anterior": 11391.63,
+    "descuadre": 0.0
+   },
+   {
+    "nombre": "Costo + % 5",
+    "clase": "COSTO_MAS_PCT",
+    "numero": 5,
+    "estado": "APROBADA",
+    "desde": "2026-10-01",
+    "hasta": "2026-10-31",
+    "periodo": 7453.76,
+    "acumulado": 24629.47,
+    "anterior": 17175.72,
+    "descuadre": 0.0
+   },
+   {
+    "nombre": "Costo + % 6",
+    "clase": "COSTO_MAS_PCT",
+    "numero": 6,
+    "estado": "PENDIENTE",
+    "desde": "2026-11-01",
+    "hasta": "2026-11-30",
+    "periodo": 7453.76,
+    "acumulado": 32083.23,
+    "anterior": 17175.72,
+    "descuadre": -7453.76
+   }
+  ],
+  "total": {
+   "contrato": 3167520.32,
+   "ejecutado": 2879019.87,
+   "avance": 0.908919,
+   "saldo": 288500.46,
+   "planillas": 34
+  }
+ },
+ "cronogramas": [
+  {
+   "nombre": "Cronograma contractual",
+   "tipo": "LINEA_BASE",
+   "total": 2754373.02,
+   "planificado": 2658563.64,
+   "ejecutado": 2510017.26,
+   "desviacion": -148546.38,
+   "irp": 0.9441,
+   "meses": [
+    {
+     "mes": "2025-08",
+     "plan": 80254.68,
+     "plan_acum": 80254.68,
+     "real": 183169.11,
+     "real_acum": 183169.11,
+     "es_real": true
+    },
+    {
+     "mes": "2025-09",
+     "plan": 101311.29,
+     "plan_acum": 181565.97,
+     "real": 311247.94,
+     "real_acum": 494417.06,
+     "es_real": true
+    },
+    {
+     "mes": "2025-10",
+     "plan": 58617.55,
+     "plan_acum": 240183.52,
+     "real": 241222.55,
+     "real_acum": 735639.6,
+     "es_real": true
+    },
+    {
+     "mes": "2025-11",
+     "plan": 191412.78,
+     "plan_acum": 431596.3,
+     "real": 338692.95,
+     "real_acum": 1074332.55,
+     "es_real": true
+    },
+    {
+     "mes": "2025-12",
+     "plan": 245241.09,
+     "plan_acum": 676837.39,
+     "real": 283204.77,
+     "real_acum": 1357537.32,
+     "es_real": true
+    },
+    {
+     "mes": "2026-01",
+     "plan": 202719.89,
+     "plan_acum": 879557.28,
+     "real": 114016.01,
+     "real_acum": 1471553.33,
+     "es_real": true
+    },
+    {
+     "mes": "2026-02",
+     "plan": 189583.62,
+     "plan_acum": 1069140.9,
+     "real": 50558.96,
+     "real_acum": 1522112.29,
+     "es_real": true
+    },
+    {
+     "mes": "2026-03",
+     "plan": 152051.52,
+     "plan_acum": 1221192.42,
+     "real": 39998.35,
+     "real_acum": 1562110.64,
+     "es_real": true
+    },
+    {
+     "mes": "2026-04",
+     "plan": 102068.87,
+     "plan_acum": 1323261.29,
+     "real": 52175.56,
+     "real_acum": 1614286.2,
+     "es_real": true
+    },
+    {
+     "mes": "2026-05",
+     "plan": 272115.88,
+     "plan_acum": 1595377.17,
+     "real": 55691.55,
+     "real_acum": 1669977.74,
+     "es_real": true
+    },
+    {
+     "mes": "2026-06",
+     "plan": 281693.2,
+     "plan_acum": 1877070.37,
+     "real": 259772.47,
+     "real_acum": 1929750.22,
+     "es_real": true
+    },
+    {
+     "mes": "2026-07",
+     "plan": 95703.07,
+     "plan_acum": 1972773.44,
+     "real": 140342.14,
+     "real_acum": 2070092.36,
+     "es_real": true
+    },
+    {
+     "mes": "2026-08",
+     "plan": 211054.94,
+     "plan_acum": 2183828.38,
+     "real": 61447.15,
+     "real_acum": 2131539.51,
+     "es_real": true
+    },
+    {
+     "mes": "2026-09",
+     "plan": 132457.51,
+     "plan_acum": 2316285.89,
+     "real": 34714.48,
+     "real_acum": 2166253.99,
+     "es_real": true
+    },
+    {
+     "mes": "2026-10",
+     "plan": 108898.02,
+     "plan_acum": 2425183.91,
+     "real": 308044.88,
+     "real_acum": 2474298.87,
+     "es_real": true
+    },
+    {
+     "mes": "2026-11",
+     "plan": 233379.73,
+     "plan_acum": 2658563.64,
+     "real": 35718.39,
+     "real_acum": 2510017.26,
+     "es_real": true
+    },
+    {
+     "mes": "2026-12",
+     "plan": 68058.82,
+     "plan_acum": 2726622.45,
+     "real": 0.0,
+     "real_acum": 0.0,
+     "es_real": false
+    },
+    {
+     "mes": "2027-01",
+     "plan": 27750.57,
+     "plan_acum": 2754373.02,
+     "real": 0.0,
+     "real_acum": 0.0,
+     "es_real": false
+    }
+   ]
+  },
+  {
+   "nombre": "Reprogramación vigente",
+   "tipo": "VIGENTE",
+   "total": 2754373.04,
+   "planificado": 2266154.16,
+   "ejecutado": 2510017.26,
+   "desviacion": 243863.1,
+   "irp": 1.1076,
+   "meses": [
+    {
+     "mes": "2025-08",
+     "plan": 183169.11,
+     "plan_acum": 183169.11,
+     "real": 183169.11,
+     "real_acum": 183169.11,
+     "es_real": true
+    },
+    {
+     "mes": "2025-09",
+     "plan": 311247.94,
+     "plan_acum": 494417.06,
+     "real": 311247.94,
+     "real_acum": 494417.06,
+     "es_real": true
+    },
+    {
+     "mes": "2025-10",
+     "plan": 241222.55,
+     "plan_acum": 735639.6,
+     "real": 241222.55,
+     "real_acum": 735639.6,
+     "es_real": true
+    },
+    {
+     "mes": "2025-11",
+     "plan": 338692.95,
+     "plan_acum": 1074332.55,
+     "real": 338692.95,
+     "real_acum": 1074332.55,
+     "es_real": true
+    },
+    {
+     "mes": "2025-12",
+     "plan": 283204.77,
+     "plan_acum": 1357537.32,
+     "real": 283204.77,
+     "real_acum": 1357537.32,
+     "es_real": true
+    },
+    {
+     "mes": "2026-01",
+     "plan": 114016.01,
+     "plan_acum": 1471553.33,
+     "real": 114016.01,
+     "real_acum": 1471553.33,
+     "es_real": true
+    },
+    {
+     "mes": "2026-02",
+     "plan": 50558.96,
+     "plan_acum": 1522112.29,
+     "real": 50558.96,
+     "real_acum": 1522112.29,
+     "es_real": true
+    },
+    {
+     "mes": "2026-03",
+     "plan": 39998.35,
+     "plan_acum": 1562110.64,
+     "real": 39998.35,
+     "real_acum": 1562110.64,
+     "es_real": true
+    },
+    {
+     "mes": "2026-04",
+     "plan": 52175.56,
+     "plan_acum": 1614286.2,
+     "real": 52175.56,
+     "real_acum": 1614286.2,
+     "es_real": true
+    },
+    {
+     "mes": "2026-05",
+     "plan": 55691.55,
+     "plan_acum": 1669977.74,
+     "real": 55691.55,
+     "real_acum": 1669977.74,
+     "es_real": true
+    },
+    {
+     "mes": "2026-06",
+     "plan": 259772.47,
+     "plan_acum": 1929750.22,
+     "real": 259772.47,
+     "real_acum": 1929750.22,
+     "es_real": true
+    },
+    {
+     "mes": "2026-07",
+     "plan": 140342.14,
+     "plan_acum": 2070092.36,
+     "real": 140342.14,
+     "real_acum": 2070092.36,
+     "es_real": true
+    },
+    {
+     "mes": "2026-08",
+     "plan": 61447.15,
+     "plan_acum": 2131539.51,
+     "real": 61447.15,
+     "real_acum": 2131539.51,
+     "es_real": true
+    },
+    {
+     "mes": "2026-09",
+     "plan": 34714.48,
+     "plan_acum": 2166253.99,
+     "real": 34714.48,
+     "real_acum": 2166253.99,
+     "es_real": true
+    },
+    {
+     "mes": "2026-10",
+     "plan": 35102.4,
+     "plan_acum": 2201356.39,
+     "real": 308044.88,
+     "real_acum": 2474298.87,
+     "es_real": true
+    },
+    {
+     "mes": "2026-11",
+     "plan": 64797.77,
+     "plan_acum": 2266154.16,
+     "real": 35718.39,
+     "real_acum": 2510017.26,
+     "es_real": true
+    },
+    {
+     "mes": "2026-12",
+     "plan": 97507.67,
+     "plan_acum": 2363661.83,
+     "real": 0.0,
+     "real_acum": 0.0,
+     "es_real": false
+    },
+    {
+     "mes": "2027-01",
+     "plan": 390711.2,
+     "plan_acum": 2754373.04,
+     "real": 0.0,
+     "real_acum": 0.0,
+     "es_real": false
+    }
+   ]
+  }
+ ],
+ "alertas": [
+  {
+   "nivel": "PELIGRO",
+   "texto": "Contrato complementario: lo ejecutado (223.921,12) pasa el contrato (220.349,78) en 3.571,34."
+  },
+  {
+   "nivel": "AVISO",
+   "texto": "Planilla 9: declara un anterior de 1.562.111,50 y la previa acumuló 1.562.110,94 (diferencia +0,56)."
+  },
+  {
+   "nivel": "AVISO",
+   "texto": "Incremento 2: declara un anterior de 9.431,20 y la previa acumuló 9.415,70 (diferencia +15,49)."
+  },
+  {
+   "nivel": "AVISO",
+   "texto": "Incremento 6: declara un anterior de 81.407,93 y la previa acumuló 112.998,26 (diferencia -31.590,33)."
+  },
+  {
+   "nivel": "AVISO",
+   "texto": "Costo + % 6: declara un anterior de 17.175,72 y la previa acumuló 24.629,47 (diferencia -7.453,76)."
+  },
+  {
+   "nivel": "AVISO",
+   "texto": "Contra la línea base la obra va 148.546,38 por debajo del plan (índice 0.94)."
+  },
+  {
+   "nivel": "INFO",
+   "texto": "3 planillas pendientes de aprobar: Complementario 6, Incremento 6, Costo + % 6"
+  }
+ ],
+ "formulario": {
+  "obra_id": "DEMO",
+  "hojas": [
+   {
+    "hoja": "AASSDATOS",
+    "esquema": "AASS",
+    "tramos": 0,
+    "campos": [
+     {
+      "clave": "responsable",
+      "etiqueta": "Responsable",
+      "grupo": "Identificación",
+      "tipo": "texto",
+      "unidad": ""
+     },
+     {
+      "clave": "fecha",
+      "etiqueta": "Fecha",
+      "grupo": "Identificación",
+      "tipo": "fecha",
+      "unidad": ""
+     },
+     {
+      "clave": "frente",
+      "etiqueta": "Frente",
+      "grupo": "Identificación",
+      "tipo": "entero",
+      "unidad": ""
+     },
+     {
+      "clave": "sector",
+      "etiqueta": "Sector",
+      "grupo": "Identificación",
+      "tipo": "texto",
+      "unidad": ""
+     },
+     {
+      "clave": "frente_maestro",
+      "etiqueta": "Maestro",
+      "grupo": "Identificación",
+      "tipo": "texto",
+      "unidad": ""
+     },
+     {
+      "clave": "manzana",
+      "etiqueta": "Manzana",
+      "grupo": "Identificación",
+      "tipo": "texto",
+      "unidad": ""
+     },
+     {
+      "clave": "referencia_principal",
+      "etiqueta": "Referencia principal",
+      "grupo": "Identificación",
+      "tipo": "texto",
+      "unidad": ""
+     },
+     {
+      "clave": "referencia_1",
+      "etiqueta": "Referencia 1",
+      "grupo": "Identificación",
+      "tipo": "texto",
+      "unidad": ""
+     },
+     {
+      "clave": "referencia_2",
+      "etiqueta": "Referencia 2",
+      "grupo": "Identificación",
+      "tipo": "texto",
+      "unidad": ""
+     },
+     {
+      "clave": "ident",
+      "etiqueta": "Ident.",
+      "grupo": "Identificación",
+      "tipo": "texto",
+      "unidad": ""
+     },
+     {
+      "clave": "cota_terreno_ini",
+      "etiqueta": "Cota terreno inicio",
+      "grupo": "Cotas",
+      "tipo": "num",
+      "unidad": "m"
+     },
+     {
+      "clave": "cota_fondo_ini",
+      "etiqueta": "Cota fondo inicio",
+      "grupo": "Cotas",
+      "tipo": "num",
+      "unidad": "m"
+     },
+     {
+      "clave": "cota_terreno_fin",
+      "etiqueta": "Cota terreno fin",
+      "grupo": "Cotas",
+      "tipo": "num",
+      "unidad": "m"
+     },
+     {
+      "clave": "cota_fondo_fin",
+      "etiqueta": "Cota fondo fin",
+      "grupo": "Cotas",
+      "tipo": "num",
+      "unidad": "m"
+     },
+     {
+      "clave": "ancho_superior",
+      "etiqueta": "Ancho superior (B M)",
+      "grupo": "Zanja",
+      "tipo": "num",
+      "unidad": "m"
+     },
+     {
+      "clave": "ancho_fondo",
+      "etiqueta": "Ancho fondo (bm)",
+      "grupo": "Zanja",
+      "tipo": "num",
+      "unidad": "m"
+     },
+     {
+      "clave": "esp_asfalto",
+      "etiqueta": "Asfalto",
+      "grupo": "Espesores",
+      "tipo": "num",
+      "unidad": "m"
+     },
+     {
+      "clave": "esp_hormigon",
+      "etiqueta": "Hormigón",
+      "grupo": "Espesores",
+      "tipo": "num",
+      "unidad": "m"
+     },
+     {
+      "clave": "esp_acera",
+      "etiqueta": "Acera",
+      "grupo": "Espesores",
+      "tipo": "num",
+      "unidad": "m"
+     },
+     {
+      "clave": "esp_adoquin",
+      "etiqueta": "Adoquín",
+      "grupo": "Espesores",
+      "tipo": "num",
+      "unidad": "m"
+     },
+     {
+      "clave": "h_mejoramiento",
+      "etiqueta": "Mejoramiento",
+      "grupo": "Alturas de capa",
+      "tipo": "num",
+      "unidad": "m"
+     },
+     {
+      "clave": "h_subbase",
+      "etiqueta": "Subbase",
+      "grupo": "Alturas de capa",
+      "tipo": "num",
+      "unidad": "m"
+     },
+     {
+      "clave": "h_base",
+      "etiqueta": "Base",
+      "grupo": "Alturas de capa",
+      "tipo": "num",
+      "unidad": "m"
+     },
+     {
+      "clave": "h_arena",
+      "etiqueta": "Cama de arena",
+      "grupo": "Alturas de capa",
+      "tipo": "num",
+      "unidad": "m"
+     },
+     {
+      "clave": "h_arenisca",
+      "etiqueta": "Arenisca",
+      "grupo": "Alturas de capa",
+      "tipo": "num",
+      "unidad": "m"
+     },
+     {
+      "clave": "h_piedra_bola",
+      "etiqueta": "Piedra bola",
+      "grupo": "Alturas de capa",
+      "tipo": "num",
+      "unidad": "m"
+     },
+     {
+      "clave": "h_lastre",
+      "etiqueta": "Lastre",
+      "grupo": "Alturas de capa",
+      "tipo": "num",
+      "unidad": "m"
+     },
+     {
+      "clave": "diametro",
+      "etiqueta": "Diámetro",
+      "grupo": "Tubería",
+      "tipo": "num",
+      "unidad": "mm"
+     },
+     {
+      "clave": "l_175",
+      "etiqueta": "175 mm",
+      "grupo": "Tubería",
+      "tipo": "num",
+      "unidad": "m"
+     },
+     {
+      "clave": "l_220",
+      "etiqueta": "220 mm",
+      "grupo": "Tubería",
+      "tipo": "num",
+      "unidad": "m"
+     },
+     {
+      "clave": "l_280",
+      "etiqueta": "280 mm",
+      "grupo": "Tubería",
+      "tipo": "num",
+      "unidad": "m"
+     },
+     {
+      "clave": "l_335",
+      "etiqueta": "335 mm",
+      "grupo": "Tubería",
+      "tipo": "num",
+      "unidad": "m"
+     },
+     {
+      "clave": "l_400",
+      "etiqueta": "400 mm",
+      "grupo": "Tubería",
+      "tipo": "num",
+      "unidad": "m"
+     },
+     {
+      "clave": "caja_1",
+      "etiqueta": "Caja 1 (≤1,00)",
+      "grupo": "Cajas y pozos",
+      "tipo": "num",
+      "unidad": "u"
+     },
+     {
+      "clave": "caja_2",
+      "etiqueta": "Caja 2 (≤1,50)",
+      "grupo": "Cajas y pozos",
+      "tipo": "num",
+      "unidad": "u"
+     },
+     {
+      "clave": "caja_3",
+      "etiqueta": "Caja 3 (≤2,00)",
+      "grupo": "Cajas y pozos",
+      "tipo": "num",
+      "unidad": "u"
+     },
+     {
+      "clave": "caja_4",
+      "etiqueta": "Caja 4 (≤2,50)",
+      "grupo": "Cajas y pozos",
+      "tipo": "num",
+      "unidad": "u"
+     },
+     {
+      "clave": "losa_cajas",
+      "etiqueta": "Losa de cajas",
+      "grupo": "Cajas y pozos",
+      "tipo": "num",
+      "unidad": "u"
+     },
+     {
+      "clave": "tapa_cajas",
+      "etiqueta": "Tapa de cajas",
+      "grupo": "Cajas y pozos",
+      "tipo": "num",
+      "unidad": "u"
+     },
+     {
+      "clave": "entibado_long",
+      "etiqueta": "Entibado (longitud)",
+      "grupo": "Entibado",
+      "tipo": "num",
+      "unidad": "m"
+     },
+     {
+      "clave": "replanteo_extra",
+      "etiqueta": "Replanteo solo exc./relleno",
+      "grupo": "Replanteo",
+      "tipo": "num",
+      "unidad": "m"
+     },
+     {
+      "clave": "abatimiento_horas",
+      "etiqueta": "Abatimiento",
+      "grupo": "Otros",
+      "tipo": "num",
+      "unidad": "h"
+     },
+     {
+      "clave": "exc_manual_largo",
+      "etiqueta": "Largo",
+      "grupo": "Excavación manual",
+      "tipo": "num",
+      "unidad": "m"
+     },
+     {
+      "clave": "exc_manual_ancho",
+      "etiqueta": "Ancho",
+      "grupo": "Excavación manual",
+      "tipo": "num",
+      "unidad": "m"
+     },
+     {
+      "clave": "exc_manual_alto",
+      "etiqueta": "Alto",
+      "grupo": "Excavación manual",
+      "tipo": "num",
+      "unidad": "m"
+     },
+     {
+      "clave": "fango_largo",
+      "etiqueta": "Largo",
+      "grupo": "Fango",
+      "tipo": "num",
+      "unidad": "m"
+     },
+     {
+      "clave": "fango_ancho",
+      "etiqueta": "Ancho",
+      "grupo": "Fango",
+      "tipo": "num",
+      "unidad": "m"
+     },
+     {
+      "clave": "fango_alto",
+      "etiqueta": "Alto",
+      "grupo": "Fango",
+      "tipo": "num",
+      "unidad": "m"
+     },
+     {
+      "clave": "observaciones",
+      "etiqueta": "Observaciones",
+      "grupo": "Observaciones",
+      "tipo": "texto",
+      "unidad": ""
+     }
+    ]
+   }
+  ],
+  "sugerencias": {
+   "responsable": [
+    "Residente de ejemplo"
+   ],
+   "sector": [
+    "SECTOR NORTE",
+    "SECTOR SUR",
+    "BARRIO CENTRAL"
+   ],
+   "frente_maestro": [
+    "Maestro uno",
+    "Maestro dos"
+   ],
+   "manzana": [
+    "MZ 1",
+    "MZ 2",
+    "MZ 3"
+   ],
+   "referencia_principal": [
+    "CALLE PRINCIPAL",
+    "AV. DE EJEMPLO"
+   ]
+  }
+ }
+}
